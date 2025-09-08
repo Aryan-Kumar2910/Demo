@@ -1,0 +1,75 @@
+  /* LoginPage.css */
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f7fafc;
+}
+
+/* Centering container */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 90vh; /* full height for vertical center */
+}
+
+/* Inside StatCard */
+.stat-card {
+  width: 100%;
+  max-width: 500px;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.stat-card h3 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #2d3748;
+}
+
+.stat-card p {
+  text-align: center;
+  color: #4a5568;
+  margin-bottom: 15px;
+}
+
+/* Inputs */
+.stat-card input,
+.stat-card select,
+.stat-card textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0 15px 0;
+  border: 1px solid #cbd5e0;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.stat-card input:focus {
+  border: 1px solid #2b6cb0;
+  box-shadow: 0 0 3px rgba(43, 108, 176, 0.4);
+}
+
+/* Buttons */
+.btn {
+  padding: 12px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.btn-primary {
+  background: #2b6cb0;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #2c5282;
+}
